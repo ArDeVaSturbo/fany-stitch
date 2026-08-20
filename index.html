@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para Fany 💙</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(180deg, #74d7f5, #bdefff);
+            color: #17445a;
+            overflow-x: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 25px 15px;
+        }
+
+        .stars {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .star {
+            position: absolute;
+            color: white;
+            font-size: 18px;
+            opacity: 0.7;
+            animation: float 5s infinite ease-in-out;
+        }
+
+        .star:nth-child(1) { left: 10%; top: 12%; animation-delay: 0s; }
+        .star:nth-child(2) { left: 80%; top: 18%; animation-delay: 1s; }
+        .star:nth-child(3) { left: 20%; top: 70%; animation-delay: 2s; }
+        .star:nth-child(4) { left: 88%; top: 75%; animation-delay: 3s; }
+        .star:nth-child(5) { left: 50%; top: 8%; animation-delay: 1.5s; }
+        .star:nth-child(6) { left: 65%; top: 55%; animation-delay: 2.5s; }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) scale(1);
+                opacity: 0.5;
+            }
+
+            50% {
+                transform: translateY(-15px) scale(1.3);
+                opacity: 1;
+            }
+        }
+
+        .card {
+            position: relative;
+            width: 100%;
+            max-width: 430px;
+            background: rgba(255,255,255,0.88);
+            border-radius: 30px;
+            padding: 30px 24px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+            backdrop-filter: blur(8px);
+            animation: appear 1s ease;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .stitch {
+            width: 170px;
+            height: 170px;
+            margin: 0 auto 15px;
+            border-radius: 50%;
+            background: #5ec8ee;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 90px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 18px;
+            color: #18759a;
+        }
+
+        .message {
+            font-size: 17px;
+            line-height: 1.65;
+            margin-bottom: 25px;
+        }
+
+        .message strong {
+            color: #18759a;
+        }
+
+        .divider {
+            width: 70%;
+            height: 2px;
+            background: #9bdff5;
+            margin: 20px auto;
+        }
+
+        .song-title {
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #18759a;
+        }
+
+        .artist {
+            font-size: 15px;
+            margin-bottom: 20px;
+            opacity: 0.75;
+        }
+
+        button {
+            border: none;
+            border-radius: 50px;
+            padding: 15px 30px;
+            font-size: 17px;
+            font-weight: bold;
+            background: #18759a;
+            color: white;
+            cursor: pointer;
+            box-shadow: 0 7px 15px rgba(0,0,0,0.2);
+            transition: 0.25s;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            background: #125d7b;
+        }
+
+        button:active {
+            transform: scale(0.96);
+        }
+
+        .footer {
+            margin-top: 25px;
+            font-size: 15px;
+            opacity: 0.75;
+        }
+
+        .heart {
+            display: inline-block;
+            animation: heartbeat 1.5s infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.2);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="stars">
+        <div class="star">✦</div>
+        <div class="star">✧</div>
+        <div class="star">✦</div>
+        <div class="star">✧</div>
+        <div class="star">✦</div>
+        <div class="star">✧</div>
+    </div>
+
+    <main class="card">
+
+        <!-- Por ahora usamos un emoji como marcador.
+             Después podemos poner una imagen de Stitch aquí. -->
+
+        <div class="stitch">
+            🩵
+        </div>
+
+        <h1>Para Fany 💙</h1>
+
+        <div class="message">
+            <p>
+                <strong>Esto es para ti y por ti, Fany. 💙</strong>
+            </p>
+
+            <br>
+
+            <p>
+                Muchas gracias por todo lo bueno que me has dado
+                y por cada esfuerzo que has hecho para estar ahí
+                conmigo, en las buenas y en las malas.
+            </p>
+
+            <br>
+
+            <p>
+                En estos últimos años te has convertido en alguien
+                fundamental en mi vida, y quiero que sepas cuánto
+                valoro tenerte en ella.
+            </p>
+
+            <br>
+
+            <p>
+                Eres una gran mujer y mereces muchas cosas buenas.
+            </p>
+
+            <br>
+
+            <p>
+                <strong>Te quiero muchísimo. 💙</strong>
+            </p>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="song-title">
+            🎧 Una canción para ti
+        </div>
+
+        <div class="artist">
+            Porque a veces una canción puede decir lo que las palabras no alcanzan.
+        </div>
+
+        <div class="song-title">
+            It's You
+        </div>
+
+        <div class="artist">
+            Henry
+        </div>
+
+        <button id="playButton">
+            ▶ Reproducir
+        </button>
+
+        <audio id="song" src="its-you.mp3"></audio>
+
+        <div class="footer">
+            Hecho especialmente para ti
+            <span class="heart">💙</span>
+        </div>
+
+    </main>
+
+    <script>
+        const song = document.getElementById("song");
+        const button = document.getElementById("playButton");
+
+        button.addEventListener("click", () => {
+
+            if (song.paused) {
+                song.play();
+
+                button.textContent = "⏸ Pausar";
+            } else {
+                song.pause();
+
+                button.textContent = "▶ Reproducir";
+            }
+
+        });
+
+        song.addEventListener("ended", () => {
+            button.textContent = "▶ Reproducir";
+        });
+    </script>
+
+</body>
+</html>
